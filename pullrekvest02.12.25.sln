@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "pullrekvest02.12.25", "pullrekvest02.12.25\pullrekvest02.12.25.csproj", "{205D00F1-E09B-4A4D-85B8-497E5A99B659}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{205D00F1-E09B-4A4D-85B8-497E5A99B659}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{205D00F1-E09B-4A4D-85B8-497E5A99B659}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{205D00F1-E09B-4A4D-85B8-497E5A99B659}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{205D00F1-E09B-4A4D-85B8-497E5A99B659}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {289869D6-CBC2-43F9-B9C9-E5A81540201B}
+	EndGlobalSection
+EndGlobal
